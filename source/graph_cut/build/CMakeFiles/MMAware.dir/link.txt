@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -Wall -Wextra -fPIC -flto -shared  -o MMAware.cpython-311-x86_64-linux-gnu.so CMakeFiles/MMAware.dir/pywrap.cpp.o 
